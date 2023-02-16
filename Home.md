@@ -43,11 +43,10 @@ _Treyvon_ -
 * need new DB table to track transaction history
 * emphasized self-study over the weekend
 
-## HW
+## Homework (We're already at home...)
 
 * use Stephen notes to play around with React
 * try to create simple React page to get comfortable over the weekend
-<br>
 * push your React page to repo by Sunday midnight
 * notify me of HW completion in Teams or comment in github push
 
