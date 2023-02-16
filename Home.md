@@ -19,8 +19,8 @@ _Keshawn_:
 * finish: Hopefully by tonight but definitely tomorrow.
 
 _Treyvon_:
-* added front end api
-* backend completed w/o validation
+* added backend logic to communicate with DB and front end logic to communicate with backend for User Profile feature
+* plan on styling and the page and adding validation this weekend
 
 ## Homework (We're already at home...)
 
