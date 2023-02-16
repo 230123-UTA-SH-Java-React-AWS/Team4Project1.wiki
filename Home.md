@@ -10,7 +10,7 @@
 ### What are you working on?
 _Jahi_ -
 <br>
-_Keyshawn_ -
+_Keshawn_ -
 <br>
 _Chudier_ -
 <br>
@@ -20,7 +20,7 @@ _Treyvon_ -
 ### When do you plan to finish?
 _Jahi_ -
 <br>
-_Keyshawn_ -
+_Keshawn_ -
 <br>
 _Chudier_ -
 <br>
@@ -30,7 +30,7 @@ _Treyvon_ -
 ### Potential problems?
 _Jahi_ -
 <br>
-_Keyshawn_ - 
+_Keshawn_ - 
 <br>
 _Chudier_ - 
 <br>
