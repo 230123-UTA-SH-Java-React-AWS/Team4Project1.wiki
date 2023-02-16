@@ -17,16 +17,6 @@ _Chudier_ -
 _Treyvon_ -
 <br>
 
-### When do you plan to finish?
-_Jahi_ -
-<br>
-_Keshawn_ -
-<br>
-_Chudier_ -
-<br>
-_Treyvon_ -
-<br>
-
 ### Potential problems?
 _Jahi_ -
 <br>
