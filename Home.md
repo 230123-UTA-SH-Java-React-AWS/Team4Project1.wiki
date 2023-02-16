@@ -22,6 +22,10 @@ _Treyvon_:
 * added backend logic to communicate with DB and front end logic to communicate with backend for User Profile feature
 * plan on styling and the page and adding validation this weekend
 
+_Jahi / Chudier_:
+* implemented p0 style backend logic that allows us to register new users into our postgresql database 
+* tomorrow we will implement the same functionality for logging
+
 ## Homework (We're already at home...)
 
 * use Stephen notes to play around with React
