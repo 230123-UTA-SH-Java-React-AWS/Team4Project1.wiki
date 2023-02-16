@@ -4,9 +4,14 @@
 * httpserver/jdbc
 * react frontend
 
-## Stand-up 02/16/2023 - We've moved from the readme to the wiki!
+## Stand-up notes 02/16/2023 - We've moved from the readme to the wiki!
+* checked React and frontend familiarity among the group.
+* while working in pairs - 1 person code, 1 person direct
+* switch up roles so everyone gets hands on time
+* need new DB table to track transaction history
+* emphasized self-study over the weekend
 
-### Project 1 progress:
+## Project 1 progress:
 ### What are you working on?
 _Jahi_ -
 <br>
@@ -26,12 +31,6 @@ _Chudier_ -
 <br>
 _Treyvon_ -
 <br>
-
-* checked React and frontend familiarity among the group.
-* while working in pairs - 1 person code, 1 person direct
-* switch up roles so everyone gets hands on time
-* need new DB table to track transaction history
-* emphasized self-study over the weekend
 
 ## Homework (We're already at home...)
 
