@@ -13,24 +13,14 @@
 
 ## Project 1 progress:
 ### What are you working on?
-_Jahi_ -
-<br>
-_Keshawn_ -
-<br>
-_Chudier_ -
-<br>
-_Treyvon_ -
-<br>
+_Keshawn_:
+* i worked on retrieving the income from the database.
+* issue: My sql statement isn't taking my '?' but when I hard code it, it works so will work on fixing that.
+* finish: Hopefully by tonight but definitely tomorrow.
 
-### Potential problems?
-_Jahi_ -
-<br>
-_Keshawn_ - 
-<br>
-_Chudier_ - 
-<br>
-_Treyvon_ -
-<br>
+_Treyvon_:
+* added front end api
+* backend completed w/o validation
 
 ## Homework (We're already at home...)
 
