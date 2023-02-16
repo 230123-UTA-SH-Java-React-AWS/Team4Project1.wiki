@@ -1,5 +1,5 @@
 # Welcome to the Team4Project1 wiki!
-## Project 1 stack:
+## Project 1 stack
 * PostgreSQL database
 * httpserver/jdbc
 * react frontend
