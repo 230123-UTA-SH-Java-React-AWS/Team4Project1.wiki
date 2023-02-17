@@ -12,7 +12,6 @@
 * emphasized self-study over the weekend
 
 ## Project 1 progress:
-### What are you working on?
 _Keshawn_:
 * i worked on retrieving the income from the database.
 * issue: My sql statement isn't taking my '?' but when I hard code it, it works so will work on fixing that.
