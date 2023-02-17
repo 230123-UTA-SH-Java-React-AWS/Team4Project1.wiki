@@ -31,9 +31,3 @@ _Jahi / Chudier_:
 * try to create simple React page to get comfortable over the weekend
 * push your React page to repo by Sunday midnight
 * notify me of HW completion in Teams or comment in github push
-
-
-
-
-
-
