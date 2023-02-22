@@ -16,7 +16,7 @@
 * redundant tasks designed on the backend were integrated into a single project build
 
 ## New Shared DB created:
-![DB Schema v.2](https://drive.google.com/file/d/1uih4fSt_sVmBOjFGkJS7IChoir9QXFbw/view?usp=share_link)
+![DB Schema v.2](https://github.com/230123-UTA-SH-Java-React-AWS/Team4Project1/blob/dcd5b8d1246e848fc66b56b3f60eda34c44e6b10/DB/MOCK_DB/postgres%20-%20Team4Project1v.2.png)
 
 As I informed everyone in Teams chat, I've created a DB instance we can all use and test on.
 I'm hosting it through AWS. I'll determine a snapshot frequency and schedule by tomorrow.
